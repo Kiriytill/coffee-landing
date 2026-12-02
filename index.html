@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кофейня «Зерно» — своя обжарка и завтраки весь день</title>
+  <meta name="description" content="Кофейня «Зерно»: свежая обжарка каждую неделю, 12 сортов зерна, завтраки весь день. Забронируйте столик онлайн.">
+  <meta property="og:title" content="Кофейня «Зерно»">
+  <meta property="og:description" content="Свежая обжарка, авторские напитки и завтраки весь день.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2a1d16">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Кофейня Зерно — на главную">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(30 16 16)" fill="currentColor"/>
+          <path d="M11 6c6 5 4 15 10 20" stroke="var(--bg)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>Зерно</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#menu" class="nav__link">Меню</a>
+        <a href="#process" class="nav__link">Обжарка</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+        <a href="#booking" class="btn btn--primary btn--sm nav__cta">Забронировать</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Первый экран ===== -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Кофейня и обжарочная · с 2019 года</p>
+          <h1 class="hero__title">Кофе, ради которого стоит <em>проснуться</em> пораньше</h1>
+          <p class="hero__lead">Обжариваем зерно сами каждую неделю, варим его вдумчиво и подаём с завтраками, которые готовим весь день.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Забронировать столик</a>
+            <a href="#menu" class="btn btn--ghost">Смотреть меню</a>
+          </div>
+          <ul class="stats">
+            <li><strong data-count="12">12</strong><span>сортов зерна</span></li>
+            <li><strong data-count="7">7</strong><span>дней от обжарки до чашки</span></li>
+            <li><strong>4,9</strong><span>рейтинг на картах</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__blob"></div>
+          <svg class="cup" viewBox="0 0 320 320">
+            <g class="steam" fill="none" stroke="#c8743c" stroke-width="6" stroke-linecap="round" opacity=".55">
+              <path d="M130 110c-14-18 14-30 0-50"/>
+              <path d="M160 105c-14-18 14-30 0-55"/>
+              <path d="M190 110c-14-18 14-30 0-50"/>
+            </g>
+            <ellipse cx="160" cy="262" rx="120" ry="18" fill="#2a1d16" opacity=".12"/>
+            <ellipse cx="160" cy="250" rx="112" ry="20" fill="#fffaf4" stroke="#2a1d16" stroke-width="4"/>
+            <path d="M80 140h160l-14 96c-2 12-12 20-24 20h-84c-12 0-22-8-24-20z" fill="#fffaf4" stroke="#2a1d16" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M240 160c40-6 46 50 4 56" fill="none" stroke="#2a1d16" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="160" cy="140" rx="80" ry="14" fill="#6b3f24" stroke="#2a1d16" stroke-width="4"/>
+            <path d="M138 138c10-8 34-8 44 0-10 6-34 6-44 0z" fill="#e8c9a4"/>
+            <path d="M96 190h128" stroke="#c8743c" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <div class="badge badge--a">Свежая обжарка<br><small>каждый вторник</small></div>
+          <div class="badge badge--b">★ 4,9 · 1 200+ отзывов</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Преимущества ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Почему к нам возвращаются</p>
+          <h2 class="section__title">Маленькая кофейня с большим вниманием к деталям</h2>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 3 14 0 18M7 5c-4 5-2 13 5 16 7-3 9-11 5-16-3-3-7-3-10 0z"/></svg>
+            </div>
+            <h3>Своя обжарка</h3>
+            <p>Обжариваем небольшими партиями прямо в кофейне, поэтому зерно всегда свежее.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            </div>
+            <h3>Зерно из 6 стран</h3>
+            <p>Эфиопия, Колумбия, Кения, Бразилия, Гватемала и Руанда: напрямую от фермеров.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>
+            </div>
+            <h3>Бариста-призёры</h3>
+            <p>Наша команда участвует в чемпионатах и знает, как раскрыть вкус каждого сорта.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2 2M9 2h6"/></svg>
+            </div>
+            <h3>Завтраки весь день</h3>
+            <p>Сырники, гранола и шакшука с 8:00 до закрытия. Проспали — не страшно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Меню ===== -->
+    <section class="section section--dark" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Меню</p>
+          <h2 class="section__title">Что попробовать сегодня</h2>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Категории меню">
+          <button class="tab is-active" role="tab" aria-selected="true" data-cat="coffee">Кофе</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="other">Не кофе</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="breakfast">Завтраки</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="dessert">Десерты</button>
+        </div>
+
+        <ul class="menu-list" id="menuList" role="tabpanel" aria-live="polite"></ul>
+        <p class="menu-note">Цены указаны в рублях. Любой кофе можно сделать на растительном молоке (+40 ₽).</p>
+      </div>
+    </section>
+
+    <!-- ===== Процесс ===== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">От зерна до чашки</p>
+          <h2 class="section__title">Как мы готовим ваш кофе</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Выбираем зерно</h3>
+            <p>Пробуем десятки лотов и берём только те, что набрали от 84 баллов по шкале SCA.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Обжариваем</h3>
+            <p>Подбираем профиль обжарки под каждый сорт: светлую для фильтра, среднюю для эспрессо.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Даём отдохнуть</h3>
+            <p>Зерно «отдыхает» 5–7 дней, чтобы вкус стал ярким и стабильным.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Варим для вас</h3>
+            <p>Каждый день калибруем помол и рецепт, чтобы чашка была одинаково вкусной.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Отзывы ===== -->
+    <section class="section section--tint" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Отзывы</p>
+          <h2 class="section__title">Что говорят гости</h2>
+        </div>
+        <div class="reviews">
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>Лучший флэт уайт в районе. Беру зерно домой: бариста всегда подскажут, что подойдёт под турку.</blockquote>
+            <figcaption><span class="avatar">А</span>Анна, гостья с 2021 года</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>Пришли на завтрак в два часа дня, и нам спокойно приготовили сырники. Уютно, тихо, можно поработать.</blockquote>
+            <figcaption><span class="avatar">Д</span>Дмитрий</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 из 5">★★★★★</div>
+            <blockquote>Забронировала столик на день рождения через сайт: всё подготовили, даже свечку в десерт поставили.</blockquote>
+            <figcaption><span class="avatar">М</span>Мария</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Бронирование ===== -->
+    <section class="section" id="booking">
+      <div class="container booking">
+        <div class="booking__info reveal">
+          <p class="eyebrow">Бронирование</p>
+          <h2 class="section__title">Забронируйте столик за минуту</h2>
+          <p>Оставьте заявку, и мы перезвоним в течение 15 минут, чтобы подтвердить бронь. Для компаний от 8 человек подготовим отдельный зал.</p>
+          <ul class="checklist">
+            <li>Бронь бесплатная</li>
+            <li>Держим столик 20 минут</li>
+            <li>Можно заказать торт заранее</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" placeholder="Как к вам обращаться" required minlength="2">
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="date">Дата</label>
+              <input id="date" name="date" type="date" required>
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="time">Время</label>
+              <select id="time" name="time" required>
+                <option value="">Выберите</option>
+              </select>
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="field">
+            <span class="label" id="guestsLabel">Количество гостей</span>
+            <div class="stepper" role="group" aria-labelledby="guestsLabel">
+              <button type="button" class="stepper__btn" data-step="-1" aria-label="Меньше гостей">−</button>
+              <input id="guests" name="guests" type="number" value="2" min="1" max="12" aria-labelledby="guestsLabel" readonly>
+              <button type="button" class="stepper__btn" data-step="1" aria-label="Больше гостей">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="comment">Комментарий <span class="optional">(необязательно)</span></label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Например: столик у окна, день рождения"></textarea>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" id="consent" required>
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <span class="field__error field__error--consent" aria-live="polite"></span>
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section--tint" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">Вопросы</p>
+          <h2 class="section__title">Частые вопросы</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>Можно ли купить зерно домой?</summary>
+            <p>Да, на витрине всегда 6–8 сортов в пачках по 250 г и 1 кг. Смелем под вашу кофеварку бесплатно.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Есть ли у вас Wi-Fi и розетки?</summary>
+            <p>Есть быстрый Wi-Fi и розетки у большинства столиков. Будем рады, если вы придёте поработать.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Можно ли с собакой?</summary>
+            <p>Конечно! Для четвероногих гостей есть миска с водой и угощения.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Вы делаете кейтеринг для офисов?</summary>
+            <p>Да, привозим кофе-брейк с бариста и выпечкой. Оставьте заявку на бронь с пометкой «кейтеринг», и мы свяжемся с вами.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info reveal">
+          <p class="eyebrow">Контакты</p>
+          <h2 class="section__title">Приходите в гости</h2>
+          <dl class="contacts__list">
+            <div><dt>Адрес</dt><dd>ул. Садовая, 12, вход со двора</dd></div>
+            <div><dt>Часы работы</dt><dd>Пн–Пт 8:00–22:00<br>Сб–Вс 9:00–23:00</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+79000000000">+7 (900) 000-00-00</a></dd></div>
+          </dl>
+          <p class="open-status" id="openStatus"></p>
+        </div>
+        <div class="map reveal" role="img" aria-label="Схема проезда: кофейня на улице Садовой">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="300" fill="#efe6da"/>
+            <g fill="#e3d6c5">
+              <rect x="20" y="20" width="110" height="80" rx="8"/><rect x="150" y="20" width="90" height="80" rx="8"/>
+              <rect x="260" y="20" width="120" height="80" rx="8"/><rect x="20" y="140" width="110" height="140" rx="8"/>
+              <rect x="260" y="140" width="120" height="60" rx="8"/><rect x="260" y="220" width="120" height="60" rx="8"/>
+            </g>
+            <rect x="150" y="140" width="90" height="140" rx="8" fill="#d7e3d2"/>
+            <g stroke="#fffaf4" stroke-width="16" fill="none">
+              <path d="M0 120h400"/><path d="M140 0v300"/><path d="M250 0v300"/>
+            </g>
+            <text x="300" y="116" font-size="11" fill="#7a6a5e" font-family="Manrope, sans-serif">ул. Садовая</text>
+            <text x="164" y="215" font-size="11" fill="#5b7a62" font-family="Manrope, sans-serif">Сквер</text>
+            <g transform="translate(196 92)">
+              <circle r="22" fill="#c8743c" opacity=".2"/>
+              <g class="map__pin">
+                <path d="M0 -26c-10 0-17 8-17 17 0 12 17 27 17 27s17-15 17-27c0-9-7-17-17-17z" fill="#c8743c"/>
+                <circle cy="-9" r="6" fill="#fffaf4"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--light">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(30 16 16)" fill="currentColor"/>
+          <path d="M11 6c6 5 4 15 10 20" stroke="var(--ink)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>Зерно</span>
+      </a>
+      <p class="footer__note">© <span id="year">2026</span> Кофейня «Зерно». Демо-проект для портфолио: бизнес вымышленный.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Модальное окно ===== -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <div class="modal__icon" aria-hidden="true">✓</div>
+      <h3 id="modalTitle">Заявка отправлена!</h3>
+      <p id="modalText">Мы перезвоним в течение 15 минут, чтобы подтвердить бронь.</p>
+      <button class="btn btn--primary" data-close>Отлично</button>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
